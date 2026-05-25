@@ -1,0 +1,9 @@
+cd "C:\Users\mojta\Desktop\HarmonyProject\frontend"
+npm run dev
+
+
+cd "C:\Users\mojta\Desktop\HarmonyProject\backend\HarmonyProject.API"
+dotnet run
+
+
+python run_tests.py
